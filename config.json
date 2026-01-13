@@ -1,0 +1,33 @@
+{
+  "drop_missing_external_id": true,
+  "partners": {
+    "acme": {
+      "file": "data/acme.txt",
+      "delimiter": "|",
+      "has_header": true,
+      "column_mapping": {
+        "external_id": "MBI",
+        "first_name": "FNAME",
+        "last_name": "LNAME",
+        "dob": "DOB",
+        "email": "EMAIL",
+        "phone": "PHONE"
+      },
+      "partner_code": "ACME"
+    },
+    "bettercare": {
+      "file": "data/bettercare.csv",
+      "delimiter": ",",
+      "has_header": true,
+      "column_mapping": {
+        "external_id": "subscriber_id",
+        "first_name": "first_name",
+        "last_name": "last_name",
+        "dob": "date_of_birth",
+        "email": "email",
+        "phone": "phone"
+      },
+      "partner_code": "BETTERCARE"
+    }
+  }
+}
